@@ -1,0 +1,351 @@
+
+
+/* ==========================
+   PRODUTOS
+========================== */
+
+
+.products-section {
+
+
+    padding: 80px 20px;
+
+
+    display: flex;
+
+
+    flex-direction: column;
+
+
+    align-items: center;
+
+
+    background: #fcecf2;
+
+
+}
+
+
+
+.products-section h2 {
+
+
+    font-family: "Playfair Display", serif;
+
+
+    font-size: 3rem;
+
+
+    color: #8b3f5f;
+
+
+    margin-bottom: 40px;
+
+
+}
+
+
+
+
+
+.products-grid {
+
+
+    width: 100%;
+
+
+    max-width: 1200px;
+
+
+    display: grid;
+
+
+    grid-template-columns:
+
+
+        repeat(auto-fit, minmax(250px, 1fr));
+
+
+    gap: 30px;
+
+
+    max-height: 550px;
+
+
+    overflow-y: auto;
+
+
+    padding: 15px;
+
+
+}
+
+
+
+/* Scroll */
+
+
+.products-grid::-webkit-scrollbar,body::-webkit-scrollbar {
+
+
+    width: 8px;
+}
+
+
+
+.products-grid::-webkit-scrollbar-thumb,body::-webkit-scrollbar-thumb {
+
+    
+    background: #cf517b;
+
+
+    border-radius: 20px;
+
+
+}
+
+
+
+/* Card */
+
+
+.product-card {
+
+
+    background: white;
+
+
+    border-radius: 25px;
+
+
+    padding: 25px;
+
+
+    display: flex;
+
+
+    flex-direction: column;
+
+
+    align-items: center;
+
+
+    justify-content: center;
+
+
+    border: 1px solid #f6d3df;
+
+
+    box-shadow:
+
+
+        0 10px 30px rgba(207, 81, 123, .12);
+
+
+    transition: .4s;
+
+
+    animation:
+
+        cardShow .8s ease;
+
+
+}
+
+
+
+
+@keyframes cardShow {
+
+
+    from {
+
+        opacity: 0;
+
+        transform: translateY(40px);
+
+    }
+
+
+    to {
+
+        opacity: 1;
+
+        transform: translateY(0);
+
+    }
+
+
+}
+
+
+
+
+.product-card:hover {
+
+
+    transform:
+
+
+        translateY(-12px) scale(1.03);
+
+
+    box-shadow:
+
+
+        0 20px 45px rgba(207, 81, 123, .25);
+
+
+}
+
+
+
+
+.product-card img {
+
+
+    width: 100%;
+
+
+    height: 180px;
+
+
+    object-fit: contain;
+
+
+    transition: .4s;
+
+
+}
+
+
+
+.product-card:hover img {
+
+
+    transform: scale(1.08);
+
+
+}
+
+
+
+
+.product-info {
+
+
+    text-align: center;
+
+
+    margin-top: 20px;
+
+
+}
+
+
+
+.product-type {
+
+
+    font-size: .85rem;
+
+
+    color: #a67c8b;
+
+
+    text-transform: uppercase;
+
+
+}
+
+
+
+.product-info h3 {
+
+
+    color: #3b2630;
+
+
+    margin: 10px 0;
+
+
+}
+
+
+
+.product-price {
+
+
+    color: #cf517b;
+
+
+    font-size: 1.2rem;
+
+
+    font-weight: bold;
+
+
+}
+
+/* ==========================
+   BOTÃO PRODUTO
+========================== */
+
+
+.product-info button {
+
+
+    width: 100%;
+
+
+    padding: 12px 20px;
+
+
+    border: none;
+
+
+    border-radius: 50px;
+
+
+    cursor: pointer;
+
+
+    color: white;
+
+
+    font-weight: 600;
+
+
+    background:
+
+        linear-gradient(135deg,
+            #cf517b,
+            #e89bb4);
+
+
+    box-shadow:
+
+        0 8px 20px rgba(207, 81, 123, .3);
+
+
+    transition: .3s;
+
+
+}
+
+
+
+.product-info button:hover {
+
+
+    transform:
+
+        translateY(-4px);
+
+
+    box-shadow:
+
+        0 15px 30px rgba(207, 81, 123, .45);
+
+
+}

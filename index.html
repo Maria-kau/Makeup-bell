@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <link rel="stylesheet" href="css/inicio.css">
+    <link rel="stylesheet" href="css/menu.css">
+    <link rel="stylesheet" href="css/pesquisa.css">
+    <link rel="stylesheet" href="css/carrinho.css">
+    <link rel="stylesheet" href="css/banner.css">
+    <link rel="stylesheet" href="css/produtos.css">
+    <link rel="stylesheet" href="css/sobre.css">
+    <link rel="stylesheet" href="css/contato.css">
+    <link rel="stylesheet" href="css/footer.css">
+
+    <title>Makeup Bell</title>
+</head>
+
+<body>
+    <header class="site-header">
+        <nav class="navbar">
+            <a href="#" class="logo" aria-label="Página inicial">
+                <span class="logo-mark">MB</span>
+                <h1>Makeup Bell</h1>
+            </a>
+
+            <div class="nav-list">
+                <ul>
+                    <li class="nav-item">
+                        <a href="#inicio">Início</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#todos-os-produtos">Projetos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#sobre">Sobre</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#contato">Contato</a>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="menu-icons">
+                <button type="button" id="searchToggle" class="icon-btn" aria-label="Abrir pesquisa">
+                    <i class="bi bi-search"></i>
+                </button>
+
+                <div class="search-box" id="searchBox">
+                    <input type="text" id="searchInput" placeholder="O que você procura?">
+                </div>
+
+                <button type="button" id="abrir-carrinho" class="icon-btn" aria-label="Abrir carrinho">
+                    <i class="bi bi-cart-fill"></i>
+                </button>
+
+                <div class="carrinho" id="carrinho">
+                    <button type="button" class="icon-fecha" id="fechar-carrinho" aria-label="Fechar carrinho">
+                        <i class="bi bi-cart-x-fill"></i>
+                    </button>
+
+                    <h2>Seu Carrinho</h2>
+
+                    <div id="lista-carrinho">
+                        <p class="carrinho-vazio">Seu carrinho está vazio.</p>
+                    </div>
+
+                    <div class="carrinho-footer">
+                        <div class="total-container">
+                            <span>Total:</span>
+                            <strong id="total-carrinho">R$ 0,00</strong>
+                        </div>
+
+                        <button id="finalizar-compra" class="btn-finalizar">Finalizar Compra</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-mobile-icon">
+                <button id="menuToggle" class="icon-btn" aria-label="Abrir menu" aria-expanded="false">
+                    <i class="bi bi-list"></i>
+                </button>
+            </div>
+        </nav>
+
+        <div class="mobile-menu" id="mobileMenu" aria-label="Menu mobile">
+            <button type="button" class="menu-close" id="menuClose" aria-label="Fechar menu">
+                <i class="bi bi-x-lg"></i>
+            </button>
+            <ul>
+                <li class="nav-item">
+                    <a href="#inicio">Início</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#todos-os-produtos">Projetos</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#sobre">Sobre</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contato">Contato</a>
+                </li>
+            </ul>
+        </div>
+    </header>
+
+    <section class="banner" id="inicio">
+        <div class="banner-content">
+
+            <h1>Bem-vindo à<br> Makeup Bell</h1>
+
+            <p>
+                Descubra a magia da maquiagem com nossos produtos de alta qualidade.
+            </p>
+
+        </div>
+        <div class="banner-image">
+
+            <img src="img/banner.png" alt="Produtos de maquiagem">
+
+        </div>
+
+    </section>
+
+
+    <section class="products-section" id="todos-os-produtos">
+        <h2>Nossos Produtos</h2>
+        <!-- O JavaScript vai injetar os cards aqui dentro sozinho -->
+        <div class="products-grid" id="productGrid">
+
+        </div>
+    </section>
+
+    <section class="sobre-section" id="sobre">
+        <div class="sobre-container">
+            <div class="sobre-texto">
+                <h2>Sobre a Makeup Bell</h2>
+                <p>
+                    A <strong>Makeup Bell</strong> nasceu da paixão por realçar a beleza única que existe em
+                    cada pessoa.
+                    Acreditamos que a maquiagem não é apenas sobre estética, mas sim sobre expressão,
+                    confiança e o poder de transformar o seu dia a dia com um toque de magia.
+                </p>
+                <p>
+                    Selecionamos cuidadosamente cada produto — de batons a bases e skincare — garantindo alta
+                    qualidade,
+                    durabilidade e texturas que cuidam da sua pele. Nosso objetivo é fazer você se sentir
+                    incrível em qualquer ocasião.
+                </p>
+                <span class="sobre-assinatura">Seja bem-vinda ao seu novo jeito de brilhar! ✨</span>
+            </div>
+
+        </div>
+    </section>
+    <section class="contato-section" id="contato">
+        <h2>Contato</h2>
+        <div class="contato-container">
+            <div class="form-contato">
+                <h2>Entre em Contato</h2>
+                <p>
+                    Tem alguma dúvida ou sugestão? Adoraríamos ouvir você! Preencha o formulário abaixo e entraremos
+                    em contato o mais rápido possível.
+                </p>
+                <form action="#" method="post" id="contato-form" class="contato-form" onsubmit="enviarwhats(event)">
+                    <input type="text" name="nome" id="nome" placeholder="Seu Nome" required>
+                    <textarea name="mensagem" id="mensagem" placeholder="Sua Mensagem" required></textarea>
+                    <button type="submit">Enviar</button>
+                </form>
+            </div>
+            <div class="infor-contato">
+                <h2>Informações de Contato</h2>
+                <p>
+                    <strong>Email:</strong> contato@makeupbell.com
+                </p>
+                <p>
+                    <strong>Telefone:</strong> (00) 99999-9999
+                </p>
+                <p>
+                    <strong>Endereço:</strong> Rua Bell, 100 - Fortaleza, CE - Brasil
+                </p>
+            </div>
+
+        </div>
+    </section>
+    <footer class="footer">
+
+        <div class="footer-container">
+
+            <div class="footer-logo">
+                <h2>Makeup Bell</h2>
+                <p>Sua beleza começa aqui. Descubra produtos que realçam sua essência.</p>
+            </div>
+
+            <div class="footer-links">
+                <h3>Institucional</h3>
+
+                <a href="#sobre">Sobre</a>
+                <a href="#">Política de Privacidade</a>
+                <a href="#">Termos de Uso</a>
+                <a href="#contato">Contato</a>
+            </div>
+
+            <div class="footer-contact">
+                <h3>Atendimento</h3>
+
+                <p>(85) 99999-9999</p>
+                <p>contato@makeupbell.com</p>
+                <p>Seg a Sex • 08h às 18h</p>
+            </div>
+
+            <div class="footer-social">
+                <h3>Redes Sociais</h3>
+
+                <a href="#"><i class="fa-brands fa-instagram"></i>instagram: makeupbell@</a>
+
+                <a href="#"><i class="fa-brands fa-facebook-f"></i>facebook: @makeupbell</a>
+
+                <a href="#"><i class="fa-brands fa-tiktok"></i>tiktok: @makeupbell</a>
+
+                <a href="#"><i class="fa-brands fa-pinterest-p"></i>pinterest: @makeupbell</a>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Makeup Bell. Todos os direitos reservados.</p>
+        </div>
+
+    </footer>
+
+    <script src="js/inicio_bell.js"></script>
+</body>
+
+</html>

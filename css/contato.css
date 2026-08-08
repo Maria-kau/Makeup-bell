@@ -1,0 +1,131 @@
+
+.contato-section {
+    width: 100%;
+    padding: 90px 5%;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    background: linear-gradient(135deg, #fff7fa, #fde1eb);
+}
+
+.contato-section h2 {
+    font-family: "Playfair Display", serif;
+    font-size: clamp(2rem, 3vw, 3rem);
+    color: #8b3f5f;
+    margin-bottom: 25px;
+}
+
+.contato-container {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1.4fr 0.9fr;
+    gap: 24px;
+    align-items: start;
+}
+
+.form-contato,
+.infor-contato {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: #ffffff;
+    padding: 28px;
+    border-radius: 25px;
+    box-shadow: 0 12px 30px rgba(207, 81, 123, 0.339);
+    transition: .3s;
+}
+
+.form-contato {
+    width: 100%;
+}
+
+.contato-form {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contato-form input,
+.contato-form textarea {
+    width: 100%;
+    padding: 10px 15px;
+    border: 2px solid #f3d3df;
+    border-radius: 15px;
+    font-size: 1rem;
+    font-family: inherit;
+    outline: none;
+    transition: .3s;
+    background: #fffafb;
+}
+
+.contato-form textarea {
+    min-height: 150px;
+    resize: vertical;
+}
+
+.contato-form input:focus,
+.contato-form textarea:focus {
+    border-color: #cf517b;
+    box-shadow: 0 0 12px rgba(207, 81, 123, .25);
+}
+
+.contato-form button {
+    width: 100%;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    color: white;
+    font-weight: 600;
+    background: linear-gradient(135deg, #cf517b, #e89bb4);
+    box-shadow: 0 8px 20px rgba(207, 81, 123, .3);
+    transition: .3s;
+}
+
+.infor-contato {
+    width: 100%;
+    align-items: flex-start;
+    gap: 16px;
+}
+
+.infor-contato p {
+    width: 100%;
+    text-align: left;
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+.infor-contato strong {
+    color: #cf517b;
+}
+
+@media (max-width: 768px) {
+    .contato-section {
+        padding: 70px 5%;
+    }
+
+    .contato-container {
+        grid-template-columns: 1fr;
+    }
+
+    .form-contato,
+    .infor-contato {
+        padding: 22px;
+    }
+}
+
+@media (max-width: 480px) {
+    .contato-section {
+        padding: 60px 4%;
+    }
+
+    .contato-section h2 {
+        margin-bottom: 18px;
+    }
+
+    .contato-form button {
+        padding: 11px 16px;
+    }
+}

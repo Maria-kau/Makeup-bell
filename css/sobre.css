@@ -1,0 +1,189 @@
+
+/* ==========================
+   SOBRE
+========================== */
+
+
+.sobre-section{
+
+
+    padding: 90px 20px;
+
+
+    background:
+        linear-gradient(
+            135deg,
+            #fff7fa,
+            #fde1eb);
+    text-align: center;
+
+
+}
+
+
+
+.sobre-container {
+
+
+    max-width: 1000px;
+
+
+    margin: auto;
+
+
+}
+
+
+
+.sobre-texto {
+
+
+    max-width: 800px;
+
+
+    margin: auto;
+
+
+    color: #5b3945;
+
+
+    font-size: 1.1rem;
+
+
+    animation:
+
+        fadeUp 1s ease;
+
+
+}
+
+
+
+@keyframes fadeUp {
+
+
+    from {
+
+
+        opacity: 0;
+
+
+        transform: translateY(40px);
+
+
+    }
+
+
+
+    to {
+
+
+        opacity: 1;
+
+
+        transform: translateY(0);
+
+
+    }
+
+
+}
+
+
+
+
+.sobre-texto h2 {
+
+
+    font-family: "Playfair Display", serif;
+
+
+    font-size: 3rem;
+
+
+    color: #8b3f5f;
+
+
+    margin-bottom: 25px;
+
+
+}
+
+
+
+.sobre-texto strong {
+
+
+    color: #cf517b;
+
+
+}
+
+
+
+.sobre-texto p {
+
+
+    margin-bottom: 20px;
+
+
+}
+
+
+
+.sobre-assinatura {
+
+
+    display: block;
+
+
+    margin-top: 30px;
+
+
+    font-weight: bold;
+
+
+    color: #cf517b;
+
+
+    font-size: 1.2rem;
+
+
+}
+
+
+
+
+/* ==========================
+   ANIMAÇÃO DE SCROLL
+========================== */
+
+
+.reveal {
+
+
+    opacity: 0;
+
+
+    transform: translateY(40px);
+
+
+    transition:
+
+        0.8s ease;
+
+
+}
+
+
+
+.reveal.active {
+
+
+    opacity: 1;
+
+
+    transform: translateY(0);
+
+
+}

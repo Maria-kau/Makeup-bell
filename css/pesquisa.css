@@ -1,0 +1,46 @@
+/* Pesquisa */
+.search-box {
+    display: flex;
+    align-items: center;
+    position: absolute;
+    top: calc(100% + 0.7rem);
+    right: 0;
+    width: min(280px, calc(100vw - 2rem));
+    padding: 0.2rem;
+    border-radius: 999px;
+    background: #fff;
+    box-shadow: 0 12px 28px rgba(15, 23, 42, 0.16);
+    opacity: 0;
+    pointer-events: none;
+    transform: translateY(-6px);
+    transition: opacity 0.25s ease, transform 0.25s ease;
+}
+
+.search-box.active {
+    opacity: 1;
+    pointer-events: auto;
+    transform: translateY(0);
+}
+
+.search-box input {
+    flex: 1;
+    width: 100%;
+    padding: 0.8rem 1rem;
+    border: none;
+    outline: none;
+    border-radius: 999px;
+    background: transparent;
+    color: #2f2a30;
+    font-size: 0.95rem;
+}
+
+.search-box input:focus {
+    box-shadow: none;
+}
+
+@media (max-width: 640px) {
+    .search-box {
+        width: min(240px, calc(100vw - 2rem));
+        top: calc(100% + 0.55rem);
+    }
+}

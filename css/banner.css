@@ -1,0 +1,409 @@
+
+/* ==========================
+   BANNER
+========================== */
+
+
+.banner {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    width: 100%;
+    height: 550px;
+
+
+    padding-top: 60px !important;
+
+
+    background:
+
+        radial-gradient(circle at top right,
+            #ffe0eb,
+            transparent 40%),
+
+        linear-gradient(135deg, #d65d85, #f9d6e2);
+
+
+    overflow: hidden;
+
+
+}
+
+
+
+/* Texto */
+
+
+.banner-content {
+
+
+    flex: 1;
+
+
+    display: flex;
+
+
+    flex-direction: column;
+
+
+    justify-content: center;
+
+
+    align-items: center;
+
+
+    padding: 30px;
+
+
+    animation:
+
+        fadeLeft 1s ease;
+
+
+}
+
+
+
+@keyframes fadeLeft {
+
+
+    from {
+
+        opacity: 0;
+
+        transform: translateX(-60px);
+
+    }
+
+
+    to {
+
+        opacity: 1;
+
+        transform: translateX(0);
+
+    }
+
+
+}
+
+
+
+.banner-content h1 {
+
+
+    font-family: "Playfair Display", serif;
+
+
+    font-size: 4rem;
+
+
+    text-align: center;
+
+
+    line-height: 1.2;
+
+
+    background: linear-gradient(135deg,
+            #7a2948,
+            #9e3f62,
+            #4a182b);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+    filter: drop-shadow(0 3px 6px rgba(0, 0, 0, .25));
+    animation:
+
+        shine 3s infinite alternate;
+
+
+}
+
+
+
+@keyframes shine {
+
+
+    from {
+
+        filter:
+
+            drop-shadow(0 0 5px #fff);
+
+    }
+
+
+    to {
+
+        filter:
+
+            drop-shadow(0 0 20px #ffc2d5);
+
+    }
+
+
+}
+
+
+
+
+.banner-content p {
+
+
+    max-width: 500px;
+
+
+    margin-top: 20px;
+
+
+    text-align: center;
+
+
+    color: #5b3945;
+
+
+    font-size: 1.2rem;
+
+
+}
+
+
+.banner-image {
+    width: 40%;
+    height: 100%;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    animation:
+
+        fadeRight 1s ease;
+
+}
+
+.banner-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    animation:
+
+        floatImage 4s ease-in-out infinite;
+
+}
+
+
+@keyframes fadeRight {
+
+
+    from {
+
+        opacity: 0;
+
+        transform: translateX(60px);
+
+    }
+
+
+    to {
+
+        opacity: 1;
+
+        transform: translateX(0);
+
+    }
+
+
+}
+
+@keyframes floatImage {
+
+
+    0%,
+    100% {
+
+
+        transform: translateY(0);
+
+    }
+
+
+    50% {
+
+
+        transform: translateY(-18px);
+
+    }
+
+
+}
+
+
+/* ======================================
+   CELULAR - até 425px
+====================================== */
+
+@media (max-width:425px){
+
+    .banner {
+        width:100%;
+        height:auto;
+        min-height: auto;
+        flex-direction:column;
+        justify-content:center;
+        align-items:center;
+        padding: 100px 16px 32px;
+        gap: 20px;
+    }
+
+    .banner-content {
+        width:100%;
+        padding: 0;
+        justify-content:center;
+        align-items:center;
+    }
+
+    .banner-content h1 {
+        font-size: 2rem;
+        line-height: 1.15;
+    }
+
+    .banner-content p {
+        font-size: 0.95rem;
+        max-width: 320px;
+        margin-top: 12px;
+    }
+
+    .banner-image {
+        width: 100%;
+        height: auto;
+        justify-content:center;
+        align-items:center;
+    }
+
+    .banner-image img {
+        width: 90%;
+        max-width: 280px;
+        height:auto;
+        object-fit:contain;
+    }
+
+}
+
+
+
+/* ======================================
+   TABLET - 426px até 768px
+====================================== */
+
+@media (min-width:426px) and (max-width:768px){
+
+    .banner {
+        height:auto;
+        min-height: auto;
+        flex-direction:column;
+        justify-content:center;
+        padding: 100px 28px 40px;
+        gap: 28px;
+    }
+
+    .banner-content {
+        width:100%;
+        padding: 0 8px;
+    }
+
+    .banner-content h1 {
+        font-size: 2.7rem;
+    }
+
+    .banner-content p {
+        font-size: 1.05rem;
+        max-width: 480px;
+    }
+
+    .banner-image {
+        width: 80%;
+        max-width: 420px;
+        height:auto;
+        justify-content:center;
+    }
+
+    .banner-image img {
+        width:100%;
+        height:auto;
+    }
+
+}
+
+
+
+/* ======================================
+   LAPTOP - 769px até 1439px
+====================================== */
+
+@media (min-width:769px) and (max-width:1439px){
+
+
+    .banner {
+
+        height:550px;
+
+        padding:80px 5% 0;
+
+    }
+
+
+
+    .banner-content h1 {
+
+        font-size:3.5rem;
+
+    }
+
+
+
+    .banner-image {
+
+        width:45%;
+
+    }
+
+}
+
+
+
+/* ======================================
+   DESKTOP GRANDE - acima de 1440px
+====================================== */
+
+@media (min-width:1440px){
+
+
+    .banner {
+
+        height:550px;
+
+        padding:80px 8% 0;
+
+    }
+
+
+
+    .banner-content h1 {
+
+        font-size:4rem;
+
+    }
+
+
+
+    .banner-image {
+
+        width:40%;
+
+    }
+
+}
